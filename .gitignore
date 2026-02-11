@@ -1,0 +1,226 @@
+# ===================================
+# Email Marketing Automation System
+# .gitignore for GitHub Upload
+# ===================================
+
+# ============ CRITICAL SECRETS ============
+.env
+.env.local
+.env.production
+.env.development
+*.env
+config.json
+secrets.json
+credentials.json
+
+# Email service credentials
+mailchimp_credentials.json
+sendgrid_api_key.txt
+smtp_credentials.json
+
+# API Keys
+*_api_key*
+*_token*
+*_secret*
+*.pem
+*.key
+*.cert
+
+# ============ PYTHON ============
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# ============ LOGS & DATA ============
+# Log files
+logs/
+*.log
+*.log.*
+log_*.txt
+
+# ============ DATABASES ============
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# ============ EMAIL MARKETING SPECIFIC ============
+# Subscriber data (GDPR sensitive)
+subscribers/
+contacts/
+email_lists/
+*.subscriber.csv
+*.subscriber.json
+
+# Campaign data
+campaigns/
+sent_emails/
+email_history/
+
+# A/B test results (may contain sensitive metrics)
+ab_test_results/
+test_reports/
+
+# Analytics data
+analytics/
+metrics/
+reports/*.pdf
+reports/*.xlsx
+reports/*.csv
+
+# Temporary files
+temp_emails/
+draft_campaigns/
+
+# ============ REACT / NODE (for dashboards) ============
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Production build
+dashboards/build/
+dashboards/dist/
+dashboards/.next/
+
+# Environment
+dashboards/.env.local
+dashboards/.env.development.local
+dashboards/.env.test.local
+dashboards/.env.production.local
+
+# React
+.eslintcache
+
+# ============ IDE & EDITORS ============
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+.idea_modules/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# ============ OS GENERATED ============
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============ TESTING & DEVELOPMENT ============
+# Test data
+test_data/
+sample_data/
+mock_data/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+.temp/
+
+# Backup files
+*.bak
+*.backup
+*_backup.*
+backup/
+
+# Cache
+.cache/
+cache/
+__cache__/
+
+# ============ KEEP THESE FILES ============
+!README.md
+!requirements.txt
+!.gitignore
+!.env.example
+!LICENSE
+!*.md
+!dashboards/*.jsx
+!examples/
+!templates/email_templates.py
+
+# ===================================
+# END OF .gitignore
+# ===================================
